@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/BainaryTD/bainary-fullstack-template/apps/api/internal/router"
+	"github.com/BainaryTD/bainary-fullstack-template/backend/internal/router"
 )
 
 func main() {

@@ -20,8 +20,8 @@ This is a domain-based modular monolith. Each backend domain is a self-contained
 
 ```bash
 docker compose up -d postgres
-cd apps/api && go run ./cmd/server
-cd apps/web && npm install && npm run dev
+cd backend && go run ./cmd/server
+cd frontend && npm install && npm run dev
 ```
 
 API health: `http://localhost:8080/api/v1/health`
